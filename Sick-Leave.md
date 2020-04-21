@@ -9,3 +9,10 @@ Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/privat
 – 10 days – at quarter pay
 
 – 30 days without pay.
+
+# How to Configure Sick Leave based on Private Sector Kuwait Labor Law
+* Leave Type
+* Leave Application
+
+# Leave Type
+# Leave Application
