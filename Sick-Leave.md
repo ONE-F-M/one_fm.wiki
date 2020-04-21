@@ -1,3 +1,4 @@
+At first go through core features of [Leave Type](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-type#leave-type) and [Leave Application](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-application) in ERPNext.
 Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/) Article(69). Subject to the provisions of Article (24) of this Law, the worker shall be entitled to the following sick leaves during the year:
 
 – 15 days – at full pay
@@ -14,8 +15,6 @@ Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/privat
 Sick Leave based on the Private Sector Kuwait Labor Law, mark as Paid Sick Leave.
 * [Leave Type](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-type)
 * [Leave Application](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-application)
-
-Click on [Leave Type](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-type#leave-type) and [Leave Application](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-application) to know more about the core features in ERPNext.
 
 ### Leave Type
 Leave Type refers to the types of leaves that an Employee can use while making Leave Applications.
