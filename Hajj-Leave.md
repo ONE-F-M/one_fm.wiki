@@ -2,8 +2,7 @@ At first go through core features of [Leave Type](https://docs.erpnext.com/docs/
 
 Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/) Article(76).The worker who spent two continuous years working for the same employer shall be entitled to 21 days leave with pay to perform Al-Hajj provided that he had not performed hajj before.
 
-## How to Configure Sick Leave based on Private Sector Kuwait Labor Law
-Sick Leave based on the Private Sector Kuwait Labor Law, mark as Paid Sick Leave.
+## How to Configure Hajj Leave based on Private Sector Kuwait Labor Law
 * [Leave Type](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave#leave-type)
 * [Leave Application](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave#leave-application)
 
