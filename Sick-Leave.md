@@ -15,8 +15,9 @@ Sick Leave based on the Private Sector Kuwait Labor Law, mark as Paid Sick Leave
 * [Leave Type](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-type)
 * [Leave Application](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-application)
 
+Click on [Leave Type](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-type#leave-type) and [Leave Application](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-application) to know more about the core features in ERPNext.
+
 ### Leave Type
-Click to know more about the core features of [Leave Type](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-type#leave-type) in ERPNext
 Leave Type refers to the types of leaves that an Employee can use while making Leave Applications.
 
 An employee can select a particular Leave Type while requesting for a leave. You can create any number of Leave Types based on your company’s requirement.
@@ -32,4 +33,8 @@ Leave Payment Breakdown Details:
 * Salary Component: Deduction Salary Component to crate Additional Salary.
 
 ### Leave Application
-Click to know more about [Leave Application](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-application) in ERPNext
+If your company has a formal system where Employees have to apply for leaves to be able to qualify as paid leaves, you can create Leave Application to track approval and usage of leaves. The applying employee requires to select their Employee record, Leave Type and the period for which the leave is taken.
+
+To create a new Leave Application, go to:
+
+> Human Resources > Leaves and Holiday > Leave Application > New Leave Application
