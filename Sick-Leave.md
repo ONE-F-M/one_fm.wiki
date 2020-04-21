@@ -30,5 +30,4 @@ Leave Payment Breakdown Details:
 * Threshold Days: Days in which the percentage of salary that have to deduct as Additional Salary.
 * Salary Component: Deduction Salary Component to crate Additional Salary.
 
-
 ### Leave Application
