@@ -1,0 +1,1 @@
+Sick Leave based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/) article(69)
