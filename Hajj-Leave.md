@@ -4,8 +4,8 @@ Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/privat
 
 ## How to Configure Sick Leave based on Private Sector Kuwait Labor Law
 Sick Leave based on the Private Sector Kuwait Labor Law, mark as Paid Sick Leave.
-* [Leave Type](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-type)
-* [Leave Application](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-application)
+* [Leave Type](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave#leave-type)
+* [Leave Application](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave#leave-application)
 
 ### Leave Type
 Leave Type refers to the types of leaves that an Employee can use while making Leave Applications.
@@ -16,12 +16,11 @@ To access Leave Type, go to:
 
 > Home > Human Resources > Leaves > Leave Type
 
-If checked **Is Hajj Leave** in Leave Type, Is Hajj Leave check will not come along with Is Leave Without Pay
+If checked **Is Hajj Leave** in Leave Type, Is Hajj Leave check will not come along with Is Leave Without Pay.
 
-Leave Payment Breakdown Details: 
-* Salary Deduction Percentage: Percentage of salary that have to deduct as Additional Salary for the threshold days.
-* Threshold Days: Days in which the percentage of salary that have to deduct as Additional Salary. Threshold days added to the threshold days in the pervious raw to get total number of days. 
-* Salary Component: Deduction Salary Component to crate Additional Salary.
+Max Leaves Allowed: This field allows you to set the maximum number of leaves of this Leave Type that Employees can apply within a Leave Period.
+
+Applicable After (Working Days): Employees who have worked with the company for this number of days are only allowed to apply for this Leave Type. Any other leaves availed by the Employees after their joining date is also considered while calculating working days.
 
 ### Leave Application
 If your company has a formal system where Employees have to apply for leaves to be able to qualify as paid leaves, you can create Leave Application to track approval and usage of leaves. The applying employee requires to select their Employee record, Leave Type and the period for which the leave is taken.
