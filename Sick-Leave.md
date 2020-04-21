@@ -1,4 +1,5 @@
 At first go through core features of [Leave Type](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-type#leave-type) and [Leave Application](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-application) in ERPNext.
+
 Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/) Article(69). Subject to the provisions of Article (24) of this Law, the worker shall be entitled to the following sick leaves during the year:
 
 – 15 days – at full pay
