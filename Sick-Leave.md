@@ -24,6 +24,12 @@ To access Leave Type, go to:
 
 Home > Human Resources > Leaves > Leave Type
 
-If checked **Is Paid Sick Leave** in Leave Type, then the leave type will ensure to enter the breakdown details. The breakdown details having deduction percentage(Percentage of salary that have to deduct as Additional Salary), threshold days(Days in which the deduction happens) and the salary component(Deduction Salary Component).
+If checked **Is Paid Sick Leave** in Leave Type, then the leave type will ensure to enter the Leave Payment Breakdown Details.
+Leave Payment Breakdown Details: 
+* Salary Deduction Percentage: Percentage of salary that have to deduct as Additional Salary.
+* Threshold Days: Days in which the percentage of salary that have to deduct as Additional Salary.
+* Salary Component: Deduction Salary Component to crate Additional Salary.
+
+
 
 ### Leave Application
