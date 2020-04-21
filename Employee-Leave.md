@@ -1,0 +1,4 @@
+According to [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/), [One FM](https://github.com/ONE-F-M/One-FM) application have made custom development in the [Leave Application](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-application) and [Leave Type](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-type#leave-type) of core ERPNext features.
+* [Sick Leave](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave)
+* [Hajj Leave](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
+* [Annual Leave](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave)
