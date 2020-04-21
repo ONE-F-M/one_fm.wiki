@@ -10,9 +10,20 @@ Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/privat
 
 – 30 days without pay.
 
-# How to Configure Sick Leave based on Private Sector Kuwait Labor Law
-* Leave Type
-* Leave Application
+## How to Configure Sick Leave based on Private Sector Kuwait Labor Law
+Sick Leave based on the Private Sector Kuwait Labor Law, mark as Paid Sick Leave.
+* [Leave Type](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-type)
+* [Leave Application](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave#leave-application)
 
-# Leave Type
-# Leave Application
+### Leave Type
+Leave Type refers to the types of leaves that an Employee can use while making Leave Applications.
+
+An employee can select a particular Leave Type while requesting for a leave. You can create any number of Leave Types based on your company’s requirement.
+
+To access Leave Type, go to:
+
+Home > Human Resources > Leaves > Leave Type
+
+If checked **Is Paid Sick Leave** in Leave Type, then the leave type will ensure to enter the breakdown details. The breakdown details having deduction percentage(Percentage of salary that have to deduct as Additional Salary), threshold days(Days in which the deduction happens) and the salary component(Deduction Salary Component).
+
+### Leave Application
