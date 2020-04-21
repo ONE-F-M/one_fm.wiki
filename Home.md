@@ -7,6 +7,3 @@ To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https
 
 ## Table of Contents
 * Employee Leaves based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/)
-  * [Sick Leave](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave)
-  * [Hajj Leave](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
-  * [Annual Leave](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave)
