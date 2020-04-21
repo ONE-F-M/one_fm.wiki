@@ -1,1 +1,3 @@
-Hajj Leave
+At first go through core features of [Leave Type](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-type#leave-type) and [Leave Application](https://docs.erpnext.com/docs/user/manual/en/human-resources/leave-application) in ERPNext.
+
+Based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/) Article(76).The worker who spent two continuous years working for the same employer shall be entitled to 21 days leave with pay to perform Al-Hajj provided that he had not performed hajj before.
