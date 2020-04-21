@@ -34,10 +34,8 @@ Leave Payment Breakdown Details:
 * Salary Component: Deduction Salary Component to crate Additional Salary.
 
 ### Leave Application
-If your company has a formal system where Employees have to apply for leaves to be able to qualify as paid leaves, you can create Leave Application to track approval and usage of leaves. The applying employee requires to select their Employee record, Leave Type and the period for which the leave is taken.
+The applying employee requires to select their Employee record, Leave Type having Is Paid Sick Leave checked and the period for which the leave is taken.
 
 To create a new Leave Application, go to:
 
 > Human Resources > Leaves and Holiday > Leave Application > New Leave Application
-
-The applying employee requires to select their Employee record, Leave Type having Is Paid Sick Leave checked and the period for which the leave is taken.
