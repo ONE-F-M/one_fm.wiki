@@ -17,7 +17,7 @@ If checked **Is Paid Annual Leave** in Leave Type, then the leave type will ensu
 
 * **Paid Sick Leave Type Dependent**: Leave Type (Is Paid Sick Leave=True), to get the number of paid sick leave days based on selected Leave Type. If not selected, then get the number of paid sick leave days for all Paid Sick Leave Type with in the Leave Allocation to update [Annual Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave-Allocation).
 
-Annual Leave Allocation Reduction: 
+**Annual Leave Allocation Reduction**: 
 * **Number of Paid Sick Leave**: Paid sick leave days compare against this field to find the percentage of reduction from daily allocation of Annual Leave.
 * **Percentage of Allocation Reduction**: Percentage of reduction of daily allocation.
 
