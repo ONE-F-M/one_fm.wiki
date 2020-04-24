@@ -5,6 +5,7 @@ One FM is built on the [Frappe Framework](https://github.com/frappe/frappe), a f
 To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https://github.com/frappe/bench).
 
 ## Table of Contents
-* [Employee Leaves](https://github.com/ONE-F-M/One-FM/wiki/Employee-Leave) based on [Private Sector Kuwait Labor Law](https://www.kuwaitlaborlaw.com/private-sector-kuwait-labor-law-detailed/)
+* [Employee Leaves](https://github.com/ONE-F-M/One-FM/wiki/Employee-Leave)
   * [Sick Leave](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave)
   * [Hajj Leave](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
+  * [Annual Leave](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave)
