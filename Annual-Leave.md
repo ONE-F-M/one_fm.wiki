@@ -15,10 +15,10 @@ To access Leave Type, go to:
 
 If checked **Is Paid Annual Leave** in Leave Type, then the leave type will ensure to enter Annual Leave Allocation Reduction.Is Paid Sick Leave check will not come along with Is Leave Without Pay
 
-* Paid Sick Leave Type Dependent: It is the Paid Sick Leave Type, to get the number of paid sick leave days based on particular Leave Type. If it is not selected, then get the number of paid sick leave for all the Paid Sick Leave Type with in the [Annual Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave-Allocation).
+* Paid Sick Leave Type Dependent: It is the Paid Sick Leave Type, to get the number of paid sick leave days based on particular Leave Type. If it is not selected, then get the number of paid sick leave for all the Paid Sick Leave Type with in the Leave Allocation to update [Annual Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave-Allocation).
 
 Annual Leave Allocation Reduction: 
-* Number of Paid Sick Leave: In which the percentage have to reduce for daily allocation.
+* Number of Paid Sick Leave: Paid sick leave days compare against this field to find the percentage of reduction from daily allocation of Annual Leave.
 * Percentage of Allocation Reduction: Percentage of reduction of daily allocation.
 
 ### Leave Application
