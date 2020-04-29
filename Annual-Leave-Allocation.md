@@ -1,0 +1,1 @@
+Incrementing the Annual Leave Allocation (Leave Type - checked [Is Paid Annual Leave](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave)) based on the Attendance and Sick Leave (Leave Type - checked [Is Paid Sick Leave](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave) taken.
