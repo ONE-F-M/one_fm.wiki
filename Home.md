@@ -5,14 +5,14 @@ One FM is built on the [Frappe Framework](https://github.com/frappe/frappe), a f
 To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https://github.com/frappe/bench).
 
 ## Table of Contents
-* [Hiring Process](https://github.com/ONE-F-M/One-FM/wiki/Employee-Leave)
-  * [ERF Request](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave)
-  * [ERF](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
-  * [Job Opening](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
-  * [Job Application](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
-  * [Career History](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
-  * [Interview Result](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
-  * [Job Offer](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
+* [Hiring Process](https://github.com/ONE-F-M/One-FM/wiki/Hiring-Process)
+  * [ERF Request](https://github.com/ONE-F-M/One-FM/wiki/ERF-Request)
+  * [ERF](https://github.com/ONE-F-M/One-FM/wiki/ERF)
+  * [Job Opening](https://github.com/ONE-F-M/One-FM/wiki/Job-Opening)
+  * [Job Application](https://github.com/ONE-F-M/One-FM/wiki/Job-Application)
+  * [Career History](https://github.com/ONE-F-M/One-FM/wiki/Career-History)
+  * [Interview Result](https://github.com/ONE-F-M/One-FM/wiki/Interview-Result)
+  * [Job Offer](https://github.com/ONE-F-M/One-FM/wiki/Job-Offer)
 
 * [Employee Leaves](https://github.com/ONE-F-M/One-FM/wiki/Employee-Leave)
   * [Sick Leave](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave)
