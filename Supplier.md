@@ -1,5 +1,6 @@
 <!-- add-breadcrumbs -->
 # Supplier
+[Supplier](https://docs.erpnext.com/docs/user/manual/en/buying/supplier)
 
 **Suppliers are companies or individuals who provide you with products or services.**
 
