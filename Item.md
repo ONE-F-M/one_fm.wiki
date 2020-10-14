@@ -1,7 +1,7 @@
 <!-- add-breadcrumbs -->
 # Item
 
-At first go through core features of [Item](https://docs.erpnext.com/docs/user/manual/en/item/contents) in ERPNext.
+At first go through core features of [Item](https://docs.erpnext.com/docs/user/manual/en/stock/item) in ERPNext.
 
 **An Item is a product or a service offered by your company.**
 
