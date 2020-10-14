@@ -18,7 +18,7 @@ Fields in future transactions will be auto-populated if the 'Default' fields lik
 
 ### 2.1 Allow creation of Purchase Invoice without Purchase Order and Purchase Receipt
 
-If the "Purchase Order Required" or "Purchase Receipt Required" option is configured as "Yes" in [Buying Settings](/docs/user/manual/en/buying/buying-settings), it can be overridden for a particular supplier by enabling the "Allow Purchase Invoice Creation Without Purchase Order" or "Allow Purchase Invoice Creation Without Purchase Receipt" in the Supplier Master.
+If the "Purchase Order Required" or "Purchase Receipt Required" option is configured as "Yes" in [Buying Settings](https://docs.erpnext.com/docs/user/manual/en/buying/buying-settings), it can be overridden for a particular supplier by enabling the "Allow Purchase Invoice Creation Without Purchase Order" or "Allow Purchase Invoice Creation Without Purchase Receipt" in the Supplier Master.
 
 ### 2.2 Currency and Price List
 **Billing Currency**: Your supplier's currency can be different from your company currency. If you choose USD for a supplier, then the currency will be filled as USD and the exchange rate shown for future purchase transactions.
