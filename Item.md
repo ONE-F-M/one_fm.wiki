@@ -13,8 +13,8 @@ To access the Item list, go to:
 ## 1. Prerequisites
 Before creating and using an Item, it is advised that you create the following first:
 
-* [Item Group](/docs/user/manual/en/stock/item-group)
-* [Warehouse](/docs/user/manual/en/stock/warehouse)
+* [Item Group](https://docs.erpnext.com/docs/user/manual/en/stock/item-group)
+* [Warehouse](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse)
 * A Unit of Measure if required
 
 ## 2. How to create an Item
@@ -28,20 +28,20 @@ Before creating and using an Item, it is advised that you create the following f
 
   * **Item Name:** Item name is the actual name of your product or service.
   
-  * **Item Code:** Item Code is a short-form to denote your Item. If you have very few Items, it is advisable to keep the Item Name and the Item Code same. This helps new users to recognize and update Item details in all transactions. In case you have a lot of Items with long names and the list runs in hundreds, it is advisable to code. To understand naming Item codes see [Item Codification](/docs/user/manual/en/stock/articles/item-codification). You can also generate Item Code based on a [Naming Series](/docs/user/manual/en/setting-up/settings/naming-series) by enabling this feature in [Stock Settings](/docs/user/manual/en/stock/stock-settings#1-item-naming-by).
+  * **Item Code:** Item Code is a short-form to denote your Item. If you have very few Items, it is advisable to keep the Item Name and the Item Code same. This helps new users to recognize and update Item details in all transactions. In case you have a lot of Items with long names and the list runs in hundreds, it is advisable to code. To understand naming Item codes see [Item Codification](https://docs.erpnext.com/docs/user/manual/en/stock/articles/item-codification). You can also generate Item Code based on a [Naming Series](https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series) by enabling this feature in [Stock Settings](https://docs.erpnext.com/docs/user/manual/en/stock/stock-settings#1-item-naming-by).
   
-  * **Item Group:** Item Group is used to categorize an Item under various criteria like products, raw materials, services, sub-assemblies, consumables or all Item groups. Create your default Item Group list under Setup > Item Group and pre-select the option while filling your New Item details under [Item Group](/docs/user/manual/en/stock/item-group). Item groups can be sub-assemblies, raw materials, etc, or based on your business use case.
+  * **Item Group:** Item Group is used to categorize an Item under various criteria like products, raw materials, services, sub-assemblies, consumables or all Item groups. Create your default Item Group list under Setup > Item Group and pre-select the option while filling your New Item details under [Item Group](https://docs.erpnext.com/docs/user/manual/en/stock/item-group). Item groups can be sub-assemblies, raw materials, etc, or based on your business use case.
   
-  * **Default Unit of Measure:** This is the default measuring unit that you will use for your product. It could be Nos, Kgs, Meters, etc. You can store all the UOMs that your product will require under Set Up> Master Data > UOM. These can be preselected while filling New Item by using % sign to get a pop up of the UOM list. Visit the [UoM](/docs/user/manual/en/stock/uom) page for more details
+  * **Default Unit of Measure:** This is the default measuring unit that you will use for your product. It could be Nos, Kgs, Meters, etc. You can store all the UOMs that your product will require under Set Up> Master Data > UOM. These can be preselected while filling New Item by using % sign to get a pop up of the UOM list. Visit the [UoM](https://docs.erpnext.com/docs/user/manual/en/stock/uom) page for more details
 
 ### 2.2 Options when creating an item
 * **Disabled**: If you disable an Item, it cannot be selected in any transaction.
 
 * **Maintain Stock:** If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item. Ensure to keep this option unchecked when creating a non-stock Item (make to order/engineer) or a service.
 
-* **Is Fixed Asset**: Tick this checkbox if this item is a company Asset. Check out the [Asset Module](/docs/user/manual/en/asset) to know more.
+* **Is Fixed Asset**: Tick this checkbox if this item is a company Asset. Check out the [Asset Module](https://docs.erpnext.com/docs/user/manual/en/asset) to know more.
 
-* **Auto Create Assets on Purchase**: If Item is a Company Asset, tick this checkbox if you want to auto create assets while purchasing this item through [Purchase Cycle](/docs/user/manual/en/buying/purchase-order). Check out the [Asset Page](/docs/user/manual/en/asset/asset) to know more.
+* **Auto Create Assets on Purchase**: If Item is a Company Asset, tick this checkbox if you want to auto create assets while purchasing this item through [Purchase Cycle](https://docs.erpnext.com/docs/user/manual/en/buying/purchase-order). Check out the [Asset Page](https://docs.erpnext.com/docs/user/manual/en/asset/asset) to know more.
 
 * **Uploading an Image**: To upload an image for your icon that will appear in all transactions, save the partially filled form. Only after your file is saved the 'Change' button will appear on the Image icon. Click on Change, then click on Upload, and upload the image.
 
@@ -54,14 +54,14 @@ Before creating and using an Item, it is advised that you create the following f
 
 ### 3.2 Barcodes
 
-Barcodes can be recorded in Items to quickly scan and add them in transactions. In the Barcodes table you can add an Item's [barcode for scanning](/docs/user/manual/en/stock/articles/track-items-using-barcode). There are two types of barcodes in ERPNext:
+Barcodes can be recorded in Items to quickly scan and add them in transactions. In the Barcodes table you can add an Item's [barcode for scanning](https://docs.erpnext.com/docs/user/manual/en/stock/articles/track-items-using-barcode). There are two types of barcodes in ERPNext:
 
 * **EAN**: The European Article Number is a 13 digit number. EAN is used internationally and recognized by more POS systems.
 * **UPC**: The Universal Product Code is a 12 digit number. UPC is generally used only in USA and Canada.
 
 ### 3.3 Inventory
 
-* **Shelf Life In Days**: This is for a product [Batch](/docs/user/manual/en/stock/batch). The number of days after which product batch will be unusable. For example, medicines.
+* **Shelf Life In Days**: This is for a product [Batch](https://docs.erpnext.com/docs/user/manual/en/stock/batch). The number of days after which product batch will be unusable. For example, medicines.
 * **End of Life**: For a single item/product, the date after which it'll be completely unusable. That is, the item will be unusable in transactions and manufacturing. For example, you're using plastic crystals for manufacturing Items for the next 5 years after which you want to use plastic beads. 
 * **Warranty**: To track a warranty period, it is necessary that the Item is serialized. When this Item is delivered, the delivery date and the expiry period is saved in the Serial Number master. Through the serial number master, you can track the warranty status.
 
@@ -70,10 +70,10 @@ Barcodes can be recorded in Items to quickly scan and add them in transactions. 
 * **Weight UOM**: The Unit of Measure for the item. This can be Nos, Kilo, etc. The Weight UoM which you use internally can be different from the purchase UoM.
 * **Weight Per Unit**: The actual weight per unit of the item. Eg: 1 kilo biscuits or 10 biscuits per pack.
 * **Default Material Request Type**: When you create a new Material Request for this item, the field set here will be selected by default in the new Material Request. This is also known as an 'indent'.
-* **Valuation Method**: Select the Valuation Method whether FIFO or Moving Average. To know more about Valuation Methods, [click here](/docs/user/manual/en/stock/articles/item-valuation-fifo-and-moving-average).
+* **Valuation Method**: Select the Valuation Method whether FIFO or Moving Average. To know more about Valuation Methods, [click here](https://docs.erpnext.com/docs/user/manual/en/stock/articles/item-valuation-fifo-and-moving-average).
 
 ### 3.4 Automatic Reordering
-When the stock of an item dips under a certain quantity, you can set an automatic reorder under 'Auto Reorder' section. This should be enabled in [Stock Settings](/docs/user/manual/en/stock/stock-settings#9-automatic-material-request). This will raise a [Material Request](/docs/user/manual/en/stock/material-request) for the Item. The user with roles Purchase Manager and Stock Manager will be **notified** when the Material Request is created.
+When the stock of an item dips under a certain quantity, you can set an automatic reorder under 'Auto Reorder' section. This should be enabled in [Stock Settings](https://docs.erpnext.com/docs/user/manual/en/stock/stock-settings#9-automatic-material-request). This will raise a [Material Request](https://docs.erpnext.com/docs/user/manual/en/stock/material-request) for the Item. The user with roles Purchase Manager and Stock Manager will be **notified** when the Material Request is created.
 
 * **Check in (group)**: In which group warehouses to check the quantity of the item.
 * **Request for**: Which warehouse to stock the item reorder.
@@ -82,12 +82,12 @@ When the stock of an item dips under a certain quantity, you can set an automati
 
   For example, If reorder level is 100 items, your reorder quantity may not necessarily be 100 items. The Reorder quantity can be greater than or equal to the reorder level. It may depend upon lead time, discount, transportation and average daily consumption.
 
-* **Material Request Type**: The [Material Request](/docs/user/manual/en/stock/material-request) type with which the stock will be reordered. This depends whether you buy the Item, manufacture it yourself or transfer it between Warehouses.
+* **Material Request Type**: The [Material Request](https://docs.erpnext.com/docs/user/manual/en/stock/material-request) type with which the stock will be reordered. This depends whether you buy the Item, manufacture it yourself or transfer it between Warehouses.
 
 > **Note**: The Material Request is created at 12 midnight depending on the set reorder level.
 
 ### 3.5 Multiple Units of Measure
-You can add alternate UoMs for an Item. If the default UoM in which you sell is numbers (NoS) but you receive it in Kilos, you can set an additional UoM with an appropriate conversion factor. For example, 500 Nos of screws = 1 Kilogram, so select Kilogram/Litre as UOM and set the conversion factor as 500. To know more about selling in different UoM, visit [this page](/docs/user/manual/en/selling/articles/Selling-in-different-UOM).
+You can add alternate UoMs for an Item. If the default UoM in which you sell is numbers (NoS) but you receive it in Kilos, you can set an additional UoM with an appropriate conversion factor. For example, 500 Nos of screws = 1 Kilogram, so select Kilogram/Litre as UOM and set the conversion factor as 500. To know more about selling in different UoM, visit [this page](https://docs.erpnext.com/docs/user/manual/en/selling/articles/Selling-in-different-UOM).
 
 ### 3.6 Serial Numbers
 
@@ -110,7 +110,7 @@ A set of Items can be manufactured in batches. This is useful for moving the bat
 
 * **Has Expiry Date**: If you tick this, the batch number will be created according to the expiry date. The expiry dates can be set in the 'Batch' master.
 
-* **Retain Sample**: To retain a minimum number of sample stock of the item. You need to set a Sample Retention Warehouse in Stock Settings for this. To know more, [click here](/docs/user/manual/en/stock/retain-sample-stock).
+* **Retain Sample**: To retain a minimum number of sample stock of the item. You need to set a Sample Retention Warehouse in Stock Settings for this. To know more, [click here](https://docs.erpnext.com/docs/user/manual/en/stock/retain-sample-stock).
 
 * **Has Serial No**: This is similar to Batch Number Series, it'll be created when you make transactions/manufacture. If you set Serial Number Series as AA, then on the first transaction a serial number like AA00001 will be created.
 
@@ -118,10 +118,10 @@ A set of Items can be manufactured in batches. This is useful for moving the bat
 
 > **Note**: Once you mark an item as serialized or batched or neither, you cannot change it after you have made a Stock Entry.
 
-To know more, visit the [Stock Reconciliation](/docs/user/manual/en/stock/stock-reconciliation) page.
+To know more, visit the [Stock Reconciliation](https://docs.erpnext.com/docs/user/manual/en/stock/stock-reconciliation) page.
 
 ### 3.8 Variants
-An Item Variant is a different version of a Item. To learn more about managing variants see [Item Variants](/docs/user/manual/en/stock/item-variants).
+An Item Variant is a different version of a Item. To learn more about managing variants see [Item Variants](https://docs.erpnext.com/docs/user/manual/en/stock/item-variants).
 
 ### 3.9 Item Defaults
 
@@ -143,15 +143,15 @@ In this section, you can define Company-wide transaction-related defaults for th
 * **Safety Stock**: “Safety Stock” is used in the report “Itemwise Recommended Reorder Level”. Based on Safety Stock, average daily consumption and the lead time, the system suggests Reorder Level of an item.
 
   Reorder Level = Safety Stock + (Average Daily Consumption * Lead Time)
-* **Last Purchase Rate**: The rate at which you last purchased this item using a [Purchase Invoice](/docs/user/manual/en/accounts/purchase-invoice) will be displayed here.
+* **Last Purchase Rate**: The rate at which you last purchased this item using a [Purchase Invoice](https://docs.erpnext.com/docs/user/manual/en/accounts/purchase-invoice) will be displayed here.
 * **Is Purchase Item:** If unticked, you won't be able to use this item in purchase transactions.
-* **Is Customer Provided Item:** Checked if Item is provided by a customer and received through **Stock Entry > Material Receipt**. If Checked, **Customer** field is Mandatory as the default customer for **Material Request**. To know more visit [this page](/docs/user/manual/en/manufacturing/articles/customer-provided-items).
+* **Is Customer Provided Item:** Checked if Item is provided by a customer and received through **Stock Entry > Material Receipt**. If Checked, **Customer** field is Mandatory as the default customer for **Material Request**. To know more visit [this page](https://docs.erpnext.com/docs/user/manual/en/manufacturing/articles/customer-provided-items).
 * **Lead time days:** Lead time days are the number of days between ordering the Item and it to reach the Warehouse.
 
 ### 3.11 Supplier Details
 
-* **Delivered by Supplier (Drop Ship)**: If the item is delivered directly by the supplier to the customer, tick this checkbox. Read more [here](/docs/user/manual/en/selling/articles/drop-shipping).
-* **Supplier Codes:** Track Item Code defined by the Suppliers for this Item. In the Purchase transactions, on selecting an Item, a Supplier Part No. will be fetched as well for the Supplier's reference. You can read more about it [here](/docs/user/manual/en/buying/articles/maintaining-suppliers-part-no-in-item).
+* **Delivered by Supplier (Drop Ship)**: If the item is delivered directly by the supplier to the customer, tick this checkbox. Read more [here](https://docs.erpnext.com/docs/user/manual/en/selling/articles/drop-shipping).
+* **Supplier Codes:** Track Item Code defined by the Suppliers for this Item. In the Purchase transactions, on selecting an Item, a Supplier Part No. will be fetched as well for the Supplier's reference. You can read more about it [here](https://docs.erpnext.com/docs/user/manual/en/buying/articles/maintaining-suppliers-part-no-in-item).
 
 ### 3.12 Foreign Trade Details
 If you're sourcing the item from another country, you can set the details here.
@@ -167,4 +167,4 @@ If you're sourcing the item from another country, you can set the details here.
 
 Quality Inspection can be done with Quick View and you need not go to a different page to update the details inspection in ERPNext.
 
-To know more about Quality Inspection, [click here](/docs/user/manual/en/stock/quality-inspection).
+To know more about Quality Inspection, [click here](https://docs.erpnext.com/docs/user/manual/en/stock/quality-inspection).
