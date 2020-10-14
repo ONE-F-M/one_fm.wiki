@@ -5,7 +5,7 @@ One FM is built on the [Frappe Framework](https://github.com/frappe/frappe), a f
 To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https://github.com/frappe/bench).
 
 ## Table of Contents
-### [Hiring Process](https://github.com/ONE-F-M/One-FM/wiki/Hiring-Process)
+#### [Hiring Process](https://github.com/ONE-F-M/One-FM/wiki/Hiring-Process)
   * [ERF Request](https://github.com/ONE-F-M/One-FM/wiki/ERF-Request)
   * [ERF (Employee Requisition Form)](https://github.com/ONE-F-M/One-FM/wiki/ERF)
   * [Job Opening](https://github.com/ONE-F-M/One-FM/wiki/Job-Opening)
@@ -14,12 +14,12 @@ To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https
   * [Interview Result](https://github.com/ONE-F-M/One-FM/wiki/Interview-Result)
   * [Job Offer](https://github.com/ONE-F-M/One-FM/wiki/Job-Offer)
 
-### [Employee Leaves](https://github.com/ONE-F-M/One-FM/wiki/Employee-Leave)
+#### [Employee Leaves](https://github.com/ONE-F-M/One-FM/wiki/Employee-Leave)
   * [Sick Leave](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave)
   * [Hajj Leave](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
   * [Annual Leave](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave)
 
-### [Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Leave-Allocation)
+##### [Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Leave-Allocation)
   * [Leave Allocation Builder](https://github.com/ONE-F-M/One-FM/wiki/Leave-Allocation-Builder)
   * [Annual Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave-Allocation)
 
