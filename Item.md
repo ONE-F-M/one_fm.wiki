@@ -1,6 +1,8 @@
 <!-- add-breadcrumbs -->
 # Item
 
+At first go through core features of [Item](https://docs.erpnext.com/docs/user/manual/en/item/contents) in ERPNext.
+
 **An Item is a product or a service offered by your company.**
 
 The term Item is also applicable to raw materials or components of products yet to be produced (before they can be sold to customers). ERPNext allows you to manage all sorts of items like raw-materials, sub-assemblies, finished goods, item variants, and service items.
