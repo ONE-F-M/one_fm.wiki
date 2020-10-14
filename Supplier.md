@@ -4,16 +4,13 @@
 **Suppliers are companies or individuals who provide you with products or services.**
 
 To access the Supplier list, go to:
-> Home > Buying > Supplier > Supplier
+> Home > GSD > Supplier > Supplier
 
 ## 1. How to create a Supplier
 1. Go to the Supplier list and click on New.
 2. Enter a name for the supplier.
 4. Select the supplier group whether Pharmaceutical, Hardware etc.
 5. Save.
-    <img class="screenshot" alt="Supplier Master" src="{{docs_base_url}}/assets/img/buying/supplier-master.png">
-
-The options to Warn RFQs, POs, Prevent RFQs, POs will be available once you create a [Supplier Scorecard](/docs/user/manual/en/buying/supplier-scorecard) and transactions are made.
 
 ## 2. Features
 
