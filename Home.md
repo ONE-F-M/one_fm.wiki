@@ -23,6 +23,6 @@ To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https
   * [Leave Allocation Builder](https://github.com/ONE-F-M/One-FM/wiki/Leave-Allocation-Builder)
   * [Annual Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave-Allocation)
 
-* One FM Purchasing
+* [One FM Purchasing](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchasing)
   * [Item](https://github.com/ONE-F-M/One-FM/wiki/Item)
   * [Supplier](https://github.com/ONE-F-M/One-FM/wiki/Supplier)
