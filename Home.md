@@ -19,7 +19,7 @@ To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https
   * [Hajj Leave](https://github.com/ONE-F-M/One-FM/wiki/Hajj-Leave)
   * [Annual Leave](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave)
 
-##### [Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Leave-Allocation)
+#### [Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Leave-Allocation)
   * [Leave Allocation Builder](https://github.com/ONE-F-M/One-FM/wiki/Leave-Allocation-Builder)
   * [Annual Leave Allocation](https://github.com/ONE-F-M/One-FM/wiki/Annual-Leave-Allocation)
 
