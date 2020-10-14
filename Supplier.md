@@ -1,6 +1,6 @@
 <!-- add-breadcrumbs -->
 # Supplier
-[Supplier](https://docs.erpnext.com/docs/user/manual/en/buying/supplier)
+At first go through core features of [Supplier](https://docs.erpnext.com/docs/user/manual/en/buying/supplier) in ERPNext.
 
 **Suppliers are companies or individuals who provide you with products or services.**
 
