@@ -17,8 +17,8 @@ To access the Request For Purchase list, go to:
 These are the statuses a Request For Purchase can be in:
 
 * **Draft**: A draft is saved but yet to be submitted to the system.
-* **Approved**: On Accept the Request For Purchase will notify the Approver defined in [One FM Purchase Settings](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchase-Settings) to Approve or Reject the Request For Purchase.
-* **Rejected**: The Request For Purchase can be Rejected by the Accepter or the Approver.
+* **Approved**: On Submitting the Request For Purchase will notify the Approver defined in [One FM Purchase Settings](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchase-Settings) to Approve or Reject the Request For Purchase.
+* **Rejected**: The Request For Purchase can be Rejected by the Approver.
 * **Cancelled**: The materials are not needed at all and the request is canceled.
 
 ## 2. Features
