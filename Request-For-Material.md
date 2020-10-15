@@ -1,7 +1,7 @@
 <!-- add-breadcrumbs -->
 # Request For Material
 
-**A Request For Material is a simple document identifying a requirement of a set of Items (products or services) for a particular reason.**
+**A Request For Material is a simple document identifying a requirement of a set of Items for a particular reason.**
 
 A Request For Material can have the following purposes:
 
