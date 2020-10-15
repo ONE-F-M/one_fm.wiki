@@ -40,8 +40,8 @@ These are the statuses a Request For Material can be in:
 ### 2.1 Items table
 * Set Item Name, description, quantity, UoM
 
-### 2.7 After Approval
+### 2.2 After Approval
 You can create the following documents:
 
 * [Request For Purchase](https://github.com/ONE-F-M/One-FM/wiki/Request-For-Purchase)
-* [Material Transfer](/docs/user/manual/en/buying/purchase-order)
+* [Material Transfer](https://docs.erpnext.com/docs/user/manual/en/stock/stock-entry) by using Stock Entry.
