@@ -9,3 +9,4 @@ At first go through core features of [Buying](https://docs.erpnext.com/docs/user
   * [Quotation Comparison Sheet](https://github.com/ONE-F-M/One-FM/wiki/Quotation-Comparison-Sheet)
   * [Purchase Order](https://docs.erpnext.com/docs/user/manual/en/buying/purchase-order)
   * [Purchase Receipt](https://docs.erpnext.com/docs/user/manual/en/stock/purchase-receipt)
+  * [One FM Purchase Settings](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchase-Settings)
