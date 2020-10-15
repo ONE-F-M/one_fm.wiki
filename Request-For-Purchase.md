@@ -17,14 +17,13 @@ To access the Request For Purchase list, go to:
 These are the statuses a Request For Purchase can be in:
 
 * **Draft**: A draft is saved but yet to be submitted to the system.
-* **Accepted**: On Submit the Request For Purchase will notify the Accepter defined in [One FM Purchase Settings](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchase-Settings) to Accept or Reject the Request For Purchase.
 * **Approved**: On Accept the Request For Purchase will notify the Approver defined in [One FM Purchase Settings](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchase-Settings) to Approve or Reject the Request For Purchase.
 * **Rejected**: The Request For Purchase can be Rejected by the Accepter or the Approver.
 * **Cancelled**: The materials are not needed at all and the request is canceled.
 
 ## 2. Features
-### 2.1 Items table
-* Set Item Name, description, quantity, UoM
+### 2.1 Requested Items table
+* Set Item Name, Description, Quantity, UOM, Required Date
 
 ### 2.2 After Submitting
 You can create the following documents:
@@ -33,7 +32,10 @@ You can create the following documents:
 * [Quotation From Supplier](https://github.com/ONE-F-M/One-FM/wiki/Quotation-From-Supplier)
 * [Quotation Comparison Sheet](https://github.com/ONE-F-M/One-FM/wiki/Quotation-Comparis-Sheet)
 
-### 2.2 After Approval
+### 2.3 Requested Items table
+* Set Item Name, Item Code, Description, Quantity, UOM, Quotation, Delivery Date
+
+### 2.4 After Approval
 You can create the following documents:
 
 * [Purchase Order](https://docs.erpnext.com/docs/user/manual/en/buying/purchase-order)
