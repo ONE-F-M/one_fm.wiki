@@ -31,8 +31,8 @@ To access the Request For Material list, go to:
 These are the statuses a Request For Material can be in:
 
 * **Draft**: A draft is saved but yet to be submitted to the system.
-* **Accepted**: On Submit the Request For Material will notify the Accepter defined in [One FM Purchase Settings](/docs/user/manual/en/stock/articles/track-items-using-barcode) to Accept or Reject the Request For Material.
-* **Approved**: On Accept the Request For Material will notify the Approver defined in [One FM Purchase Settings](/docs/user/manual/en/stock/articles/track-items-using-barcode) to Approve or Reject the Request For Material.
+* **Accepted**: On Submit the Request For Material will notify the Accepter defined in [One FM Purchase Settings](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchase-Settings) to Accept or Reject the Request For Material.
+* **Approved**: On Accept the Request For Material will notify the Approver defined in [One FM Purchase Settings](https://github.com/ONE-F-M/One-FM/wiki/One-FM-Purchase-Settings) to Approve or Reject the Request For Material.
 * **Rejected**: The Request For Material can be Rejected by the Accepter or the Approver.
 * **Cancelled**: The materials are not needed at all and the request is canceled.
 
@@ -43,5 +43,5 @@ These are the statuses a Request For Material can be in:
 ### 2.7 After Approval
 You can create the following documents:
 
-* [Request For Purchase](/docs/user/manual/en/buying/request-for-quotation)
+* [Request For Purchase](https://github.com/ONE-F-M/One-FM/wiki/Request-For-Purchase)
 * [Material Transfer](/docs/user/manual/en/buying/purchase-order)
