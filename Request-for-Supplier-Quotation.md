@@ -28,7 +28,7 @@ In Sales/Purchase transactions, there might be certain Terms and Conditions base
 
 ### 3.4 Send Supplier Emails
 
-    Email the Suppliers with details of Item Requirements for Submitting their Quotations
+Email the Suppliers with details of Item Requirements for Submitting their Quotations
 
 ## 4. Creating a Supplier Quotation after RFQ
 After creation of Request for Supplier Quotation, should be Approved by Finance and by Management. There are two ways to generate Supplier Quotation from Request for Supplier Quotation.
