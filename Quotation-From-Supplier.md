@@ -32,4 +32,4 @@ many cases, especially if you have centralized buying, you may want to record al
 
 ## 2. Features
 ### 2.1 After Submitting
-Can create Quotation Comparison Sheet
+Can create [Quotation Comparison Sheet](https://github.com/ONE-F-M/One-FM/wiki/Quotation-Comparison-Sheet)
