@@ -14,22 +14,22 @@ To access Request for Supplier Quotation, go to:
 
 ## 3. Features
 
-### 3.2 The Get Suppliers button
+### 3.1 The Get Suppliers button
 Instead of entering the suppliers manually in the table, you can also fetch them using this button. When you click on the Get Suppliers button, you will see a field 'Get Suppliers By'. There are two options to fetch suppliers: by groups. 
 
 * **By Group**: Select 'Item Group' and choose the item group from which suppliers need to be added. For example, if you select Hardware, all your hardware suppliers will be added so that you can get a quote from all of them.
 
-### 3.3 Message for Supplier
+### 3.2 Message for Supplier
 Enter any additional messages for the Supplier in this field. This field can be auto filled using an 'Email Template'. The field to select an Email Template is just above Message for Supplier.
 
-### 3.4 Terms and Conditions
+### 3.3 Terms and Conditions
 
 In Sales/Purchase transactions, there might be certain Terms and Conditions based on which the Supplier provides goods or services to the Customer. You can apply the Terms and Conditions to transactions and they will appear when printing the document. To know about Terms and Conditions, [click here](/docs/user/manual/en/setting-up/print/terms-and-conditions)
 
 ## 4. Creating a Supplier Quotation after RFQ
-After creation of Request for Supplier Quotation, there are two ways to generate Supplier Quotation from Request for Supplier Quotation.
+After creation of Request for Supplier Quotation, should be Approved by Finance and by Management. There are two ways to generate Supplier Quotation from Request for Supplier Quotation.
 
-### 4.1 Supplier Quotation by User
+### 4.1 Supplier Quotation by ERP User
 
 1. Open Request for Supplier Quotation and click on **Supplier Quotation > Create**.
 
