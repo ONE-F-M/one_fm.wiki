@@ -32,8 +32,9 @@ You can create the following documents:
 * [Quotation From Supplier](https://github.com/ONE-F-M/One-FM/wiki/Quotation-From-Supplier)
 * [Quotation Comparison Sheet](https://github.com/ONE-F-M/One-FM/wiki/Quotation-Comparis-Sheet)
 
-### 2.3 Requested Items table
+### 2.3 Items to Order table
 * Set Item Name, Item Code, Description, Quantity, UOM, Quotation, Delivery Date
+On Submitting [Quotation Comparison Sheet](https://github.com/ONE-F-M/One-FM/wiki/Quotation-Comparis-Sheet) Items to Order will be set, we have to select Item Code for each item line of Items to Order. On Approval [Purchase Order](https://docs.erpnext.com/docs/user/manual/en/buying/purchase-order) can create for Item to Order.
 
 ### 2.4 After Approval
 You can create the following documents:
