@@ -26,14 +26,18 @@ Enter any additional messages for the Supplier in this field. This field can be 
 
 In Sales/Purchase transactions, there might be certain Terms and Conditions based on which the Supplier provides goods or services to the Customer. You can apply the Terms and Conditions to transactions and they will appear when printing the document. To know about Terms and Conditions, [click here](/docs/user/manual/en/setting-up/print/terms-and-conditions)
 
+### 3.4 Send Supplier Emails
+
+    Email the Suppliers with details of Item Requirements for Submitting their Quotations
+
 ## 4. Creating a Supplier Quotation after RFQ
 After creation of Request for Supplier Quotation, should be Approved by Finance and by Management. There are two ways to generate Supplier Quotation from Request for Supplier Quotation.
 
 ### 4.1 Supplier Quotation by ERP User
 
-1. Open Request for Supplier Quotation and click on **Supplier Quotation > Create**.
+1. Open Request for Purchase and click on **Create > Quotation from Supplier**.
 
-2. Select the Supplier, click on the supplier again. In this page, click on the + next to 'Supplier Quotation'. A new Supplier Quotation page will be opened, user has to enter the quantity, rate and submit it.
+2. Select the Supplier and Request for Supplier Quotation, user has to enter the quantity, rate and submit it.
     
 ### 4.2 Supplier Quotation from Supplier
 
