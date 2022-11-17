@@ -13,6 +13,7 @@ To Install [One Fm](https://github.com/ONE-F-M/One-FM), use [Frappe Bench](https
   * [Career History](https://github.com/ONE-F-M/One-FM/wiki/Career-History)
   * [Interview Result](https://github.com/ONE-F-M/One-FM/wiki/Interview-Result)
   * [Job Offer](https://github.com/ONE-F-M/One-FM/wiki/Job-Offer)
+  * [Onboard Employee](https://github.com/ONE-F-M/One-FM/wiki/Onboard-Employee)
 
 #### [Employee Leaves](https://github.com/ONE-F-M/One-FM/wiki/Employee-Leave)
   * [Sick Leave](https://github.com/ONE-F-M/One-FM/wiki/Sick-Leave)
