@@ -34,9 +34,10 @@
 ## Create User
  The Onboarding Officer can create User Id for the Employee referenced in the Onboard Employee record, if `User Created` is not set.
 
-## Auto User Creation from Employee record
+## Auto Create User from Employee record
  User will be created right after the employee is created if we configured in HR and Payroll Additional Settings.
  If company email exist in employee record it will create user id with the company email, if not exist the company email system will create a user id with the employee id
  
-
+## Auto Create Employee Id and set to Employee record
+ Employee id in employee record will be created right after the employee is created if we configured in HR and Payroll Additional Settings.
 
